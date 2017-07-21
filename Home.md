@@ -6,4 +6,4 @@ This is the place to find understand the GTM implementation strategy and archite
 
 * [Naming Conventions]()
 * [Architecture]()
-* [Snippets]
+* [Snippets]()
